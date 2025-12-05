@@ -1,0 +1,35 @@
+# 开发环境依赖包
+# 仅用于本地开发和测试，生产环境不需要安装
+
+# 代码格式化
+black==23.12.1
+isort==5.13.2
+
+# 代码检查
+flake8==7.0.0
+pylint==3.0.3
+pylint-django==2.5.5
+
+# 类型检查
+mypy==1.7.1
+django-stubs==4.2.7
+
+# 测试
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# 调试
+ipython==8.19.0
+django-debug-toolbar==4.2.0
+django-extensions==3.2.3
+
+# API文档
+drf-yasg==1.21.7
+
+# 数据生成
+faker==21.0.0
+
+# 性能分析
+django-silk==5.0.4
